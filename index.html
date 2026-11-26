@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Tiara Helena Soebakri</title>
+  <style>
+    :root {
+      --blush: #ffe4ec;
+      --petal: #ffc2d6;
+      --rose: #e8477f;
+      --berry: #5e1a3a;
+      --cream: #fff8fa;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+      background:
+        radial-gradient(circle at 12% 18%, var(--petal) 0 120px, transparent 121px),
+        radial-gradient(circle at 90% 85%, var(--petal) 0 160px, transparent 161px),
+        var(--blush);
+      color: var(--berry);
+      font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    main {
+      width: 100%;
+      max-width: 560px;
+      background: var(--cream);
+      border: 3px solid var(--rose);
+      border-radius: 28px 28px 28px 6px;
+      padding: 40px 36px 36px;
+      box-shadow: 10px 10px 0 var(--petal);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 7vw, 2.9rem);
+      font-weight: 700;
+      font-style: italic;
+      line-height: 1.1;
+      color: var(--rose);
+    }
+
+    .nim {
+      display: inline-block;
+      margin: 0 0 28px;
+      padding: 4px 14px;
+      background: var(--berry);
+      color: var(--cream);
+      border-radius: 999px;
+      font-size: 0.95rem;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.25rem;
+      color: var(--berry);
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 28px;
+      padding: 0;
+    }
+
+    li {
+      padding: 6px 16px;
+      background: var(--petal);
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    blockquote {
+      margin: 0;
+      padding: 4px 0 4px 18px;
+      border-left: 5px solid var(--rose);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.1rem;
+      max-width: 60ch;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 0.85rem;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tiara Helena Soebakri</h1>
+    <p class="nim">NIM 202557201008</p>
+
+    <h2>Keahlian dan hobi</h2>
+    <ul>
+      <li>Hobi 1</li>
+      <li>Hobi 2</li>
+      <li>Keahlian 1</li>
+    </ul>
+
+    <h2>Tentang container</h2>
+    <blockquote>
+      Container membungkus aplikasi beserta kebutuhannya, sehingga bisa berjalan sama di komputer mana pun.
+    </blockquote>
+
+    <footer>Tugas Teknologi Open Source, Minggu 9. Disajikan oleh container Nginx.</footer>
+  </main>
+</body>
+</html>
